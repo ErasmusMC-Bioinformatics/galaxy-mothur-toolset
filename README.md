@@ -1,5 +1,9 @@
 # Galaxy mothur Toolset
 
+NOTICE: this project is deprecated. For mothur tools, please see the Galaxy IUC tool repository: https://github.com/galaxyproject/tools-iuc/tree/main/tools/mothur
+The tools are also installed on [usegalaxy.eu](https://usegalaxy.eu)
+
+
 All information pertaining to the Galaxy mothur Toolset (GmT) project
 
 ## Publication
